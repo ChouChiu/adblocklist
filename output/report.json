@@ -1,7 +1,7 @@
 {
-  "startTime": "2026-12-01 06:32:33",
-  "endTime": "2026-12-01 06:32:45",
-  "durationMs": 11608,
+  "startTime": "2026-12-02 13:38:39",
+  "endTime": "2026-12-02 13:38:49",
+  "durationMs": 9836,
   "totalSourcesConfigured": 39,
   "totalSourcesEnabled": 39,
   "totalSourcesSuccess": 39,
@@ -22,8 +22,8 @@
         "reason": "GitHub 热门中文广告规则项目，超低内存占用且高频维护"
       },
       "success": true,
-      "durationMs": 99,
-      "rawLineCount": 1972,
+      "durationMs": 57,
+      "rawLineCount": 1970,
       "validRuleCount": 1926
     },
     {
@@ -41,9 +41,9 @@
         "reason": "国际权威低误杀规则，遵循 Block Don't break 哲学"
       },
       "success": true,
-      "durationMs": 1535,
-      "rawLineCount": 63295,
-      "validRuleCount": 63182
+      "durationMs": 1073,
+      "rawLineCount": 63683,
+      "validRuleCount": 63571
     },
     {
       "source": {
@@ -60,9 +60,9 @@
         "reason": "历史悠久、审核严格，社区公认零误杀声誉"
       },
       "success": true,
-      "durationMs": 1005,
-      "rawLineCount": 3591,
-      "validRuleCount": 3566
+      "durationMs": 820,
+      "rawLineCount": 3597,
+      "validRuleCount": 3572
     },
     {
       "source": {
@@ -79,9 +79,9 @@
         "reason": "全球公认的高质量综合过滤源，全方位阻断广告、追踪器与遥测"
       },
       "success": true,
-      "durationMs": 98,
-      "rawLineCount": 227310,
-      "validRuleCount": 226942
+      "durationMs": 74,
+      "rawLineCount": 224029,
+      "validRuleCount": 223654
     },
     {
       "source": {
@@ -98,9 +98,9 @@
         "reason": "防止应用、电视与移动端硬编码 DoH 逃避局域网 DNS 去广告防护"
       },
       "success": true,
-      "durationMs": 29,
-      "rawLineCount": 16599,
-      "validRuleCount": 16522
+      "durationMs": 32,
+      "rawLineCount": 16436,
+      "validRuleCount": 16359
     },
     {
       "source": {
@@ -117,9 +117,9 @@
         "reason": "有效防范网络黑产与欺诈钓鱼，提供基础金融安全防护"
       },
       "success": true,
-      "durationMs": 26,
-      "rawLineCount": 10699,
-      "validRuleCount": 10685
+      "durationMs": 18,
+      "rawLineCount": 10707,
+      "validRuleCount": 10693
     },
     {
       "source": {
@@ -136,9 +136,9 @@
         "reason": "专项阻断高频弹窗域名，显著提升网页浏览体验"
       },
       "success": true,
-      "durationMs": 117,
-      "rawLineCount": 71797,
-      "validRuleCount": 71765
+      "durationMs": 77,
+      "rawLineCount": 71534,
+      "validRuleCount": 71502
     },
     {
       "source": {
@@ -155,9 +155,9 @@
         "reason": "有效遏制恶意软件利用动态 DNS 建立隐蔽 C2 通信"
       },
       "success": true,
-      "durationMs": 25,
-      "rawLineCount": 1955,
-      "validRuleCount": 1941
+      "durationMs": 31,
+      "rawLineCount": 1957,
+      "validRuleCount": 1943
     },
     {
       "source": {
@@ -174,9 +174,9 @@
         "reason": "阻断恶意推广下载器与捆绑安装包传播路径"
       },
       "success": true,
-      "durationMs": 99,
-      "rawLineCount": 1422,
-      "validRuleCount": 1406
+      "durationMs": 26,
+      "rawLineCount": 1424,
+      "validRuleCount": 1408
     },
     {
       "source": {
@@ -193,7 +193,7 @@
         "reason": "遏制小米生态设备自带开屏与遥测数据回传"
       },
       "success": true,
-      "durationMs": 124,
+      "durationMs": 77,
       "rawLineCount": 426,
       "validRuleCount": 405
     },
@@ -212,7 +212,7 @@
         "reason": "遏制华为生态设备自带广告与用户行为数据回传"
       },
       "success": true,
-      "durationMs": 108,
+      "durationMs": 77,
       "rawLineCount": 161,
       "validRuleCount": 137
     },
@@ -231,7 +231,7 @@
         "reason": "针对三星设备自带遥测与推送广告的专项过滤"
       },
       "success": true,
-      "durationMs": 108,
+      "durationMs": 77,
       "rawLineCount": 214,
       "validRuleCount": 200
     },
@@ -250,7 +250,7 @@
         "reason": "家庭大屏去广告，有效改善 LG 电视使用体验"
       },
       "success": true,
-      "durationMs": 17,
+      "durationMs": 140,
       "rawLineCount": 476,
       "validRuleCount": 462
     },
@@ -269,7 +269,7 @@
         "reason": "遏制操作系统级别的后台隐蔽数据追踪"
       },
       "success": true,
-      "durationMs": 98,
+      "durationMs": 27,
       "rawLineCount": 425,
       "validRuleCount": 354
     },
@@ -288,7 +288,7 @@
         "reason": "海外智能家居设备遥测阻断专项补充"
       },
       "success": true,
-      "durationMs": 98,
+      "durationMs": 77,
       "rawLineCount": 395,
       "validRuleCount": 381
     },
@@ -307,9 +307,9 @@
         "reason": "结合 AdGuard Base、Tracking 和 EasyList，由官方团队维护"
       },
       "success": true,
-      "durationMs": 79,
-      "rawLineCount": 198969,
-      "validRuleCount": 198047
+      "durationMs": 139,
+      "rawLineCount": 199422,
+      "validRuleCount": 198500
     },
     {
       "source": {
@@ -326,7 +326,7 @@
         "reason": "GitHub 2.7w+ stars，全球最广泛使用的 hosts 拦截源"
       },
       "success": true,
-      "durationMs": 44,
+      "durationMs": 51,
       "rawLineCount": 87447,
       "validRuleCount": 80569
     },
@@ -345,7 +345,7 @@
         "reason": "移动端广告拦截基石，覆盖常用 App 广告与追踪域名"
       },
       "success": true,
-      "durationMs": 177,
+      "durationMs": 600,
       "rawLineCount": 10608,
       "validRuleCount": 6520
     },
@@ -364,7 +364,7 @@
         "reason": "家庭场景针对智能电视广告的专用补充源"
       },
       "success": true,
-      "durationMs": 279,
+      "durationMs": 322,
       "rawLineCount": 292,
       "validRuleCount": 150
     },
@@ -383,7 +383,7 @@
         "reason": "家庭游戏设备广告拦截专项补充"
       },
       "success": true,
-      "durationMs": 98,
+      "durationMs": 77,
       "rawLineCount": 90,
       "validRuleCount": 17
     },
@@ -402,7 +402,7 @@
         "reason": "覆盖国内主流品牌 OPPO/Realme 移动设备的原生去广告需求"
       },
       "success": true,
-      "durationMs": 117,
+      "durationMs": 103,
       "rawLineCount": 549,
       "validRuleCount": 535
     },
@@ -421,7 +421,7 @@
         "reason": "覆盖国内主流品牌 Vivo/iQOO 移动设备的原生去广告需求"
       },
       "success": true,
-      "durationMs": 107,
+      "durationMs": 77,
       "rawLineCount": 318,
       "validRuleCount": 304
     },
@@ -440,7 +440,7 @@
         "reason": "针对 iOS/macOS 生态的遥测与内置广告过滤"
       },
       "success": true,
-      "durationMs": 98,
+      "durationMs": 77,
       "rawLineCount": 113,
       "validRuleCount": 99
     },
@@ -459,7 +459,7 @@
         "reason": "国内知名维护者 CJX 维护的烦人元素补充规则"
       },
       "success": true,
-      "durationMs": 98,
+      "durationMs": 51,
       "rawLineCount": 1864,
       "validRuleCount": 162
     },
@@ -478,7 +478,7 @@
         "reason": "针对视频流媒体广告的专项规则"
       },
       "success": true,
-      "durationMs": 129,
+      "durationMs": 104,
       "rawLineCount": 181,
       "validRuleCount": 27
     },
@@ -497,7 +497,7 @@
         "reason": "与乘风视频规则配套，由资深维护者持续维护的经典中文规则"
       },
       "success": true,
-      "durationMs": 11,
+      "durationMs": 140,
       "rawLineCount": 1249,
       "validRuleCount": 135
     },
@@ -516,9 +516,9 @@
         "reason": "Adblock Plus 官方中国区基础规则库"
       },
       "success": true,
-      "durationMs": 100,
-      "rawLineCount": 17811,
-      "validRuleCount": 5913
+      "durationMs": 456,
+      "rawLineCount": 17826,
+      "validRuleCount": 5927
     },
     {
       "source": {
@@ -535,8 +535,8 @@
         "reason": "全球公认的跟踪器拦截行业基准"
       },
       "success": true,
-      "durationMs": 112,
-      "rawLineCount": 54664,
+      "durationMs": 479,
+      "rawLineCount": 54670,
       "validRuleCount": 44580
     },
     {
@@ -554,7 +554,7 @@
         "reason": "资深安全维护者运营数十年的经典源"
       },
       "success": true,
-      "durationMs": 115,
+      "durationMs": 268,
       "rawLineCount": 13444,
       "validRuleCount": 13111
     },
@@ -573,7 +573,7 @@
         "reason": "补充穿山甲、优量汇等移动端 SDK 域名"
       },
       "success": true,
-      "durationMs": 115,
+      "durationMs": 35,
       "rawLineCount": 3242,
       "validRuleCount": 3224
     },
@@ -592,7 +592,7 @@
         "reason": "补充短视频与海外移动端原生追踪器过滤"
       },
       "success": true,
-      "durationMs": 22,
+      "durationMs": 28,
       "rawLineCount": 561,
       "validRuleCount": 547
     },
@@ -611,7 +611,7 @@
         "reason": "家庭场景下海外主流智能电视去广告补充"
       },
       "success": true,
-      "durationMs": 105,
+      "durationMs": 73,
       "rawLineCount": 75,
       "validRuleCount": 61
     },
@@ -630,7 +630,7 @@
         "reason": "有效防范黑产利用廉价/免费顶级域名批量注册钓鱼欺诈站点"
       },
       "success": true,
-      "durationMs": 96,
+      "durationMs": 77,
       "rawLineCount": 145,
       "validRuleCount": 128
     },
@@ -649,9 +649,9 @@
         "reason": "剔除死链与失效域名，保留高危活跃威胁，兼顾极高防御强度与文件体积控制"
       },
       "success": true,
-      "durationMs": 453,
-      "rawLineCount": 171306,
-      "validRuleCount": 170808
+      "durationMs": 102,
+      "rawLineCount": 167079,
+      "validRuleCount": 166583
     },
     {
       "source": {
@@ -668,9 +668,9 @@
         "reason": "为海外全量版提供高覆盖率的权威全量源"
       },
       "success": true,
-      "durationMs": 1886,
-      "rawLineCount": 212826,
-      "validRuleCount": 212564
+      "durationMs": 1601,
+      "rawLineCount": 212470,
+      "validRuleCount": 212207
     },
     {
       "source": {
@@ -687,7 +687,7 @@
         "reason": "规则覆盖面极广，纳入 full 级别并依靠排除表防误杀"
       },
       "success": true,
-      "durationMs": 246,
+      "durationMs": 440,
       "rawLineCount": 108133,
       "validRuleCount": 107928
     },
@@ -706,9 +706,9 @@
         "reason": "权威安全威胁情报上游，轻量高精准，补充恶意软件防护"
       },
       "success": true,
-      "durationMs": 606,
-      "rawLineCount": 19364,
-      "validRuleCount": 2263
+      "durationMs": 336,
+      "rawLineCount": 19378,
+      "validRuleCount": 2274
     },
     {
       "source": {
@@ -725,7 +725,7 @@
         "reason": "社区知名高频维护反恶意软件上游，零误杀口碑良好"
       },
       "success": true,
-      "durationMs": 29,
+      "durationMs": 26,
       "rawLineCount": 13990,
       "validRuleCount": 11692
     },
@@ -744,16 +744,16 @@
         "reason": "专项强化全量版反钓鱼与账号防盗安全防护"
       },
       "success": true,
-      "durationMs": 496,
-      "rawLineCount": 146909,
-      "validRuleCount": 146429
+      "durationMs": 567,
+      "rawLineCount": 147060,
+      "validRuleCount": 146578
     }
   ],
-  "totalRawRules": 1464887,
-  "totalValidNormalizedRules": 1405687,
-  "totalExcludedCount": 2356,
+  "totalRawRules": 1457640,
+  "totalValidNormalizedRules": 1398425,
+  "totalExcludedCount": 2361,
   "totalWhitelistedCount": 116,
-  "totalDeduplicatedCount": 843554,
+  "totalDeduplicatedCount": 841674,
   "matrixStats": [
     {
       "matrixKey": "lite-china",
@@ -761,10 +761,10 @@
       "region": "china",
       "fileName": "lite-china.txt",
       "filePath": "output/lite-china.txt",
-      "totalCount": 63310,
+      "totalCount": 63699,
       "allowCount": 99,
-      "blockCount": 63211,
-      "fileSizeBytes": 1435275
+      "blockCount": 63600,
+      "fileSizeBytes": 1443816
     },
     {
       "matrixKey": "lite-overseas",
@@ -772,10 +772,10 @@
       "region": "overseas",
       "fileName": "lite-overseas.txt",
       "filePath": "output/lite-overseas.txt",
-      "totalCount": 64889,
+      "totalCount": 65276,
       "allowCount": 99,
-      "blockCount": 64790,
-      "fileSizeBytes": 1465302
+      "blockCount": 65177,
+      "fileSizeBytes": 1473744
     },
     {
       "matrixKey": "lite-all",
@@ -783,10 +783,10 @@
       "region": "all",
       "fileName": "lite-all.txt",
       "filePath": "output/lite-all.txt",
-      "totalCount": 64938,
+      "totalCount": 65325,
       "allowCount": 99,
-      "blockCount": 64839,
-      "fileSizeBytes": 1466450
+      "blockCount": 65226,
+      "fileSizeBytes": 1474892
     },
     {
       "matrixKey": "standard-china",
@@ -794,10 +794,10 @@
       "region": "china",
       "fileName": "standard-china.txt",
       "filePath": "output/standard-china.txt",
-      "totalCount": 365830,
+      "totalCount": 366190,
       "allowCount": 123,
-      "blockCount": 365707,
-      "fileSizeBytes": 8562851
+      "blockCount": 366067,
+      "fileSizeBytes": 8569965
     },
     {
       "matrixKey": "standard-overseas",
@@ -805,10 +805,10 @@
       "region": "overseas",
       "fileName": "standard-overseas.txt",
       "filePath": "output/standard-overseas.txt",
-      "totalCount": 388312,
+      "totalCount": 388510,
       "allowCount": 122,
-      "blockCount": 388190,
-      "fileSizeBytes": 9047964
+      "blockCount": 388388,
+      "fileSizeBytes": 9052870
     },
     {
       "matrixKey": "standard-all",
@@ -816,10 +816,10 @@
       "region": "all",
       "fileName": "standard-all.txt",
       "filePath": "output/standard-all.txt",
-      "totalCount": 389549,
+      "totalCount": 389751,
       "allowCount": 123,
-      "blockCount": 389426,
-      "fileSizeBytes": 9068425
+      "blockCount": 389628,
+      "fileSizeBytes": 9073387
     },
     {
       "matrixKey": "full-china",
@@ -827,10 +827,10 @@
       "region": "china",
       "fileName": "full-china.txt",
       "filePath": "output/full-china.txt",
-      "totalCount": 536569,
+      "totalCount": 531986,
       "allowCount": 123,
-      "blockCount": 536446,
-      "fileSizeBytes": 12327799
+      "blockCount": 531863,
+      "fileSizeBytes": 12218765
     },
     {
       "matrixKey": "full-overseas",
@@ -838,10 +838,10 @@
       "region": "overseas",
       "fileName": "full-overseas.txt",
       "filePath": "output/full-overseas.txt",
-      "totalCount": 553975,
+      "totalCount": 548479,
       "allowCount": 122,
-      "blockCount": 553853,
-      "fileSizeBytes": 12754221
+      "blockCount": 548357,
+      "fileSizeBytes": 12628245
     },
     {
       "matrixKey": "full-all",
@@ -849,10 +849,10 @@
       "region": "all",
       "fileName": "full-all.txt",
       "filePath": "output/full-all.txt",
-      "totalCount": 562133,
+      "totalCount": 556751,
       "allowCount": 123,
-      "blockCount": 562010,
-      "fileSizeBytes": 12899565
+      "blockCount": 556628,
+      "fileSizeBytes": 12776215
     }
   ]
 }
