@@ -1,9 +1,9 @@
 ! Title: AdBlocklist - LITE - ALL
-! Version: 2026-12-17 10:49:45
-! Last modified: 2026-12-17 10:49:45
-! Total count: 71000
+! Version: 2026-12-17 20:22:23
+! Last modified: 2026-12-17 20:22:23
+! Total count: 70999
 ! Allowlist count: 99
-! Blocklist count: 70901
+! Blocklist count: 70900
 ! Homepage: https://github.com/chouchiu/adblocklist
 ! License: MIT
 ! Notice: Generated automatically. Do not edit manually.
@@ -19262,7 +19262,6 @@
 ||dfifgtileuypv.com^
 ||dfinery.ai^
 ||dfiqvf0syzl54.cloudfront.net^
-||dfirma.pl^
 ||dfizzpfojfgtj.website^
 ||dfjaezjlqkefm.website^
 ||dfjbhysfylimy.site^
@@ -19770,7 +19769,6 @@
 ||dknnlu3s1bnz7.cloudfront.net^
 ||dkoccyhty.in^
 ||dkogasrysffmn.space^
-||dkonto.pl^
 ||dkoyoemelselm.site^
 ||dkphbpakvgftxm.com^
 ||dkrbus.com^
@@ -22967,6 +22965,7 @@
 ||events-sandbox.data.msn.com^
 ||events-stream-svc.cordial.com^
 ||events-stream-svc.usw2.cordial.com^
+||events-temp.artlist.io^
 ||events-tracker.deliveroo.net^
 ||events-us.freshsuccess.com^
 ||events.air.tv^
@@ -35086,7 +35085,6 @@
 ||live-eu.blushtales.com^
 ||live-eu.familynonstop.com^
 ||live-eu.midnightmanga.com^
-||live-website.com^
 ||live.amplifo.com^
 ||live.blushtales.com^
 ||live.careplusvn.com^
@@ -61119,6 +61117,7 @@
 ||tvqagropu.com^
 ||tvqamnmdgqaes.space^
 ||tvsagvzrifspl.online^
+||tvscipixel.com^
 ||tvspix.com^
 ||tvsquared.com^
 ||tvtbscuqmanrg.online^
