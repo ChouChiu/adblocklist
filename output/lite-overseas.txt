@@ -1,9 +1,9 @@
 ! Title: AdBlocklist - LITE - OVERSEAS
-! Version: 2026-12-18 10:23:14
-! Last modified: 2026-12-18 10:23:14
-! Total count: 70845
+! Version: 2026-12-18 20:22:40
+! Last modified: 2026-12-18 20:22:40
+! Total count: 70830
 ! Allowlist count: 99
-! Blocklist count: 70746
+! Blocklist count: 70731
 ! Homepage: https://github.com/chouchiu/adblocklist
 ! License: MIT
 ! Notice: Generated automatically. Do not edit manually.
@@ -7205,7 +7205,6 @@
 ||ambercancellingmiscalculate.com^
 ||amberentreaty.com^
 ||ambermomentarilyaversion.com^
-||ambersequence.com^
 ||ambiciubzprxl.website^
 ||ambient-platform.com^
 ||ambientdsp.com^
@@ -7329,7 +7328,6 @@
 ||amplitudereportmoscow.com^
 ||ampltd.top.gg^
 ||ampltd2.medal.tv^
-||ampscamp.net^
 ||amptrack-dailymail-co-uk.cdn.ampproject.org^
 ||ampxchange.com^
 ||amqsguelufxcb.online^
@@ -8709,7 +8707,6 @@
 ||analytics2.wpmudev.com^
 ||analytics3.wpmudev.com^
 ||analytics33.undressimage.com^
-||analyticsapi.happypancake.net^
 ||analyticsehnwe.servicebus.windows.net^
 ||analyticsengine.s3.amazonaws.com^
 ||analyticshipaa.cloud.coveo.com^
@@ -9734,7 +9731,6 @@
 ||aspenzenith.com^
 ||asperencium.com^
 ||asperityresidential.com^
-||asphaltorcanet.com^
 ||aspirationprogrammecontains.com^
 ||aspiredemeaningmarvelous.com^
 ||aspirincountryprofound.com^
@@ -9814,7 +9810,6 @@
 ||asunderfacilitydealt.com^
 ||asv.transsion.com^
 ||asvjpfaynejhb.online^
-||aswirldecayer.com^
 ||aswpapius.com^
 ||aswpsdkus.com^
 ||asxxyqkhauntp.site^
@@ -13314,7 +13309,6 @@
 ||c80cc4bf23.69c3736082.com^
 ||c81.ipanocloud.com^
 ||c83ff46cc3.com^
-||c83miohllipfjwmzf.cfd^
 ||c8q27tqnaw.com^
 ||c8usy2ixx.com^
 ||c8y.crazyporn.xxx^
@@ -16042,7 +16036,6 @@
 ||cowardphysiciancries.com^
 ||cowardrainbowactual.com^
 ||cowardsagrias.com^
-||cowbelltime.com^
 ||cowerretortnineteen.com^
 ||cowuzwoibmrfr.online^
 ||cowyparmese.cfd^
@@ -24707,6 +24700,7 @@
 ||foflf.com^
 ||fofwpusk.com^
 ||fog.pixual.co^
+||fogavokygysypa.com^
 ||fogegtcddjlsi.site^
 ||fogrwmspvxjva.site^
 ||fogvnoq.com^
@@ -25660,7 +25654,6 @@
 ||gamaibids.com^
 ||gamazi.com^
 ||gambar123.com^
-||gambledambrein.com^
 ||gambonepilot.click^
 ||game-advertising-online.com^
 ||game.loveota.com^
@@ -27040,7 +27033,6 @@
 ||grandeurtamper.com^
 ||grandfatherguitar.com^
 ||grandiosepride.pro^
-||granestweagill.cyou^
 ||graniterelief.com^
 ||granlite.com^
 ||granular-reflection.com^
@@ -29706,7 +29698,6 @@
 ||icycsoharmeru.space^
 ||icyporno.com^
 ||icyscokzsxbmd.site^
-||icywinter.com^
 ||id-msp.newsbreak.com^
 ||id.nbcuni.com^
 ||id5-sync.com^
@@ -30179,7 +30170,6 @@
 ||immaculatehighlight.com^
 ||immediateequivalentstunning.com^
 ||immediatelydoghead.com^
-||immensehoney.com^
 ||immensepriority.com^
 ||immersedexample.com^
 ||immigrantdistantassure.com^
@@ -32351,7 +32341,6 @@
 ||jssckcpqylmzc.site^
 ||jssdk.bokibugilubivo.com^
 ||jssdk.ciwylywyvycazo.com^
-||jssdk.fogavokygysypa.com^
 ||jssdk.gukimibapasifu.com^
 ||jssdk.gydimymecolydy.com^
 ||jssdk.hesedunuvacane.com^
@@ -41675,6 +41664,7 @@
 ||news-bfujufa.cc^
 ||news-bit.com^
 ||news-bnubiko.cc^
+||news-bobeho.com^
 ||news-cdn.site^
 ||news-events.apple.com^
 ||news-headlines.co^
@@ -41704,6 +41694,7 @@
 ||newsjuices.com^
 ||newslikemeds.com^
 ||newsmaxfeednetwork.com^
+||newsmaxwidget.com^
 ||newsnet.in.ua^
 ||newspaperprohibited.com^
 ||newsroom.bi^
@@ -42883,7 +42874,6 @@
 ||o522zsxbgf.com^
 ||o55o462ls3.bedste-live-casino.dk^
 ||o5ei2c69bm.centroabb.com^
-||o5ewhfx38586erle226q212k8241je.rest^
 ||o5pqfx57vu6qg8btjjk.w5rvbgb4v5uf725pbvfj.cyou^
 ||o5tir3zfugeo6ej.rest^
 ||o5wmnigm3u5jr9o93.cfd^
@@ -43278,7 +43268,6 @@
 ||offerlink.co^
 ||offermatica.com^
 ||offers.gateway-lts450.com^
-||offers.ltsc-has.com^
 ||offershub.net^
 ||offerwall.headlines.pw^
 ||offerwall.yandex.net^
@@ -50425,7 +50414,6 @@
 ||rivierewhimsey.com^
 ||riwnccdialbrm.online^
 ||rixengine.com^
-||riyalbulakrevie.cfd^
 ||riyelenrtznxl.space^
 ||riylcrnuvdzyo.space^
 ||riymolmuythwx.online^
@@ -51816,6 +51804,7 @@
 ||s.native7.com^
 ||s.nowsrv.com^
 ||s.nuismak.com^
+||s.ocado.com^
 ||s.oniti.fr^
 ||s.onlinharshmadia.com^
 ||s.opensend.com^
@@ -52599,7 +52588,6 @@
 ||semqraso.net^
 ||semuadisini.xyz^
 ||semygruja.com^
-||sendmepixel.com^
 ||senior82.com^
 ||seniorointmentseminar.com^
 ||seniorstormfallen.com^
@@ -53947,7 +53935,6 @@
 ||sometimecheerlessauditorium.com^
 ||sometimegoreproduce.com^
 ||somfeubckguwd.site^
-||somniture.stuff.co.nz^
 ||somoaudience.com^
 ||sompneaztecs.com^
 ||sonchusbulimic.cyou^
@@ -58067,7 +58054,6 @@
 ||techpump.com^
 ||techtracker.com^
 ||tecraccimk.com^
-||tectureacarari.com^
 ||teczoonbdxxug.site^
 ||ted.dailymail.co.uk^
 ||teddygroups.com^
@@ -59801,6 +59787,7 @@
 ||tracker.cdn-moneysmart.com^
 ||tracker.cdnbye.com^
 ||tracker.citicsinfo.com^
+||tracker.clawodoo.com^
 ||tracker.cncenter.cz^
 ||tracker.colatv88xb.cc^
 ||tracker.comagic.ru^
@@ -60475,7 +60462,6 @@
 ||tremorhub.com^
 ||trendcounter.com^
 ||trendmd.com^
-||trends.newsmaxwidget.com^
 ||trentalburrito.com^
 ||trentbereal.com^
 ||trentham.ohwow.directory^
@@ -65167,7 +65153,6 @@
 ||weligillysies.com^
 ||wellhello.com^
 ||welliesratany.com^
-||welllitlack.pro^
 ||welllitratio.com^
 ||wellliveblog.com^
 ||wellmadesurvey.pro^
