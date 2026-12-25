@@ -1,9 +1,9 @@
 ! Title: AdBlocklist - LITE - OVERSEAS
-! Version: 2026-12-25 11:23:03
-! Last modified: 2026-12-25 11:23:03
-! Total count: 71349
+! Version: 2026-12-25 21:10:01
+! Last modified: 2026-12-25 21:10:01
+! Total count: 71321
 ! Allowlist count: 99
-! Blocklist count: 71250
+! Blocklist count: 71222
 ! Homepage: https://github.com/chouchiu/adblocklist
 ! License: MIT
 ! Notice: Generated automatically. Do not edit manually.
@@ -4957,13 +4957,11 @@
 ||ads-img-bak.xhscdn.com^
 ||ads-img-qc.xhscdn.com^
 ||ads-img.mozilla.org^
-||ads-impressions.com^
 ||ads-interfaces.sc-cdn.net^
 ||ads-library.globo.com^
 ||ads-m.rustore.ru^
 ||ads-marketing-vivofs.vivo.com.cn^
 ||ads-media.gameforge.com^
-||ads-monitor.xyz^
 ||ads-partners.coupang.com^
 ||ads-pixiv.net^
 ||ads-platform.zalo.me^
@@ -5412,7 +5410,6 @@
 ||ads.zalo.me^
 ||ads.zaloapp.com^
 ||ads.zhinengxiyifang.cn^
-||ads.zorvec.name^
 ||ads.zunia.vn^
 ||ads01.pages.dev^
 ||ads1-adnow.com^
@@ -6196,7 +6193,6 @@
 ||affectionatelyarmorybreeder.com^
 ||affectionatelyuniversitysuffice.com^
 ||affectionatestorage.com^
-||affectionknit.com^
 ||affectionoverturn.com^
 ||affectionparson.com^
 ||affectionpossibility.com^
@@ -7288,7 +7284,6 @@
 ||ammhmvurnghxn.space^
 ||ammkaqpak.in^
 ||ammkthgqgatco.space^
-||ammofolly.cyou^
 ||ammonia20.com^
 ||ammoniacognatesupportive.com^
 ||ammonicdowsing.com^
@@ -12028,6 +12023,7 @@
 ||bluejay.wearegray.com^
 ||bluekai.com^
 ||bluelithium.com^
+||bluenest.net^
 ||blueoyster.click^
 ||blueparrot.media^
 ||bluesandals.xyz^
@@ -14434,7 +14430,6 @@
 ||checkcdn.net^
 ||checkitoutxx.com^
 ||checkm8.com^
-||checkmyimp.com^
 ||checkoutfree.com^
 ||checkstat.nl^
 ||cheekchoppergaily.com^
@@ -15437,7 +15432,6 @@
 ||col.surfside.io^
 ||colafaultsruns.com^
 ||colanbalkily.com^
-||colapuchera.com^
 ||colbwxlsfenwn.website^
 ||coldbalance.com^
 ||coldflownews.com^
@@ -16804,7 +16798,6 @@
 ||curvemodernforester.com^
 ||curveshore.com^
 ||curvppvhbuico.online^
-||cushiondrum.com^
 ||customad.cnn.com^
 ||customads.co^
 ||customaryprevention.com^
@@ -19589,7 +19582,6 @@
 ||discoursebandspublish.com^
 ||discoursefulfilledauditory.com^
 ||discourseoxidizingtransfer.com^
-||discover-tech.io^
 ||discoveredcowardlymadden.com^
 ||discovermustystarter.com^
 ||discovernative.com^
@@ -27242,7 +27234,6 @@
 ||gre.groobee.io^
 ||greaseguts.com^
 ||great.xxxbanglavideo.com^
-||greatcello.com^
 ||greatchime.mobi^
 ||greatdexchange.com^
 ||greatkitten.biz^
@@ -30591,7 +30582,6 @@
 ||inestimablereddencloset.com^
 ||inetlog.ru^
 ||inetoe.xyz^
-||inevitable79.com^
 ||inexeyxzouqzh.space^
 ||inexhaustiblenormcall.com^
 ||inexpedientlads.com^
@@ -34495,7 +34485,6 @@
 ||landingpagelagi.vn^
 ||landkarts.com^
 ||landlordmexicansole.com^
-||landmengingers.cfd^
 ||landscaperedressave.com^
 ||landscapestoleabbey.com^
 ||landsideresendtrousers.com^
@@ -41139,7 +41128,6 @@
 ||mtree.com^
 ||mtrogqnlvrnzr.online^
 ||mtrokjdgwtrhw.space^
-||mtrtb.com^
 ||mtscxmuhtzkui.site^
 ||mttkrmejmzbpu.space^
 ||mtueecezoqlmx.site^
@@ -41489,7 +41477,6 @@
 ||myvppmgositlb.website^
 ||mywatchtones.com^
 ||mywb.fr^
-||myweb3id.io^
 ||mywondertrip.com^
 ||mywovcjadrtcb.online^
 ||myxzlowmrjldr.space^
@@ -46221,7 +46208,6 @@
 ||pig.nigano.com^
 ||pig.notion.chat^
 ||pig.pupuapi.com^
-||pigdomlaulauantar.cyou^
 ||pigeon.ashlean.com^
 ||pigeon.thankyuu.com^
 ||pigeoncontentmentcotton.com^
@@ -46589,7 +46575,6 @@
 ||plasticdamage.com^
 ||plasticerror.com^
 ||plastleislike.com^
-||platc-tester.com^
 ||platform.artilleryads.com^
 ||platform.iteratehq.com^
 ||platform.loyaltylion.com^
@@ -51220,7 +51205,6 @@
 ||ronnikeryx.shop^
 ||ronniunnoted.com^
 ||ronracepub.com^
-||ronyonswastabl.rest^
 ||roobetaffiliates.com^
 ||rook.behmann.at^
 ||rook.clarify.io^
@@ -52611,7 +52595,6 @@
 ||savoryorange.com^
 ||savoy.storage.cubecdn.net^
 ||savttuegxztst.site^
-||sawbucksnyes.com^
 ||sawfish.hxd-lab.de^
 ||sawfish.loqbooq.app^
 ||sawmdfmrnogeuh.com^
@@ -52762,7 +52745,6 @@
 ||scoundrelbreakdown.com^
 ||scounter.rambler.ru^
 ||scout.data.funkedigital.de^
-||scouterdaw.com^
 ||scowljkqwjtvj.online^
 ||scowlsdensus.cyou^
 ||scowpoppanasals.com^
@@ -53520,7 +53502,6 @@
 ||shenouth.com^
 ||shenshiads.com^
 ||sher.index.hu^
-||sherbetpeptids.click^
 ||sherlock-events-sampler.ebay.com^
 ||shesubscriptions.com^
 ||shetfiowkmzap.website^
@@ -53615,6 +53596,7 @@
 ||shpgceahdtjsh.site^
 ||shprhqfnjkqf.com^
 ||shpyxmtsqnsay.space^
+||shredform.com^
 ||shrewdnarrative.com^
 ||shrewkabonga.com^
 ||shrfxxvnjmfry.online^
@@ -53753,7 +53735,6 @@
 ||sindonpavis.cyou^
 ||sinebryuga.link^
 ||sinehut.com^
-||sinescaffoy.com^
 ||singledatetime.com^
 ||singlefeed.com^
 ||singlegirlsfinder.com^
@@ -56949,7 +56930,6 @@
 ||stericsgyokuro.top^
 ||sterilecontradiction.com^
 ||steroidprop.com^
-||stervemiconia.com^
 ||stesywijy.com^
 ||stevesmovies.com^
 ||stewardconvenienceslisp.com^
@@ -59086,7 +59066,6 @@
 ||tiladlolbtu.in^
 ||tilastot.tuppipeli.fi^
 ||tilearoma.com^
-||tilestalayot.com^
 ||tilljoyfully.com^
 ||tiltgardenheadlight.com^
 ||tilttrk.com^
@@ -62766,7 +62745,6 @@
 ||unwrittenheight.pro^
 ||unxvbclfpnkow.online^
 ||unynuatetmujq.space^
-||unzenlutose.cyou^
 ||uoarghkmwxcvj.website^
 ||uofddaueodbeq.space^
 ||uogfbhwssmwwd.space^
@@ -63019,7 +62997,6 @@
 ||useful-claim.com^
 ||usefulblock.com^
 ||usefulcontentsites.com^
-||usefulgate.biz^
 ||usefullyvirginity.com^
 ||usefulotter.com^
 ||usefulspeak.com^
@@ -64197,7 +64174,6 @@
 ||virgingrapefruitweariness.com^
 ||virnews.club^
 ||virtuagirlhd.com^
-||virtualvincent.com^
 ||virtuedeadlock.com^
 ||virtuous-beer.com^
 ||virtuous-carry.pro^
@@ -64253,7 +64229,6 @@
 ||vizoalygrenn.com^
 ||vizvaz.com^
 ||vj.robrun.games^
-||vj1qxuz49opx2k1ytxineu97w.rest^
 ||vjbeoxtxjpvis.space^
 ||vjcgldwobwola.site^
 ||vjcstugdlkbbg.online^
@@ -65949,6 +65924,7 @@
 ||wiki.nihongopro.blog^
 ||wikia-ads.wikia.com^
 ||wikimjcxvwrps.space^
+||wikiquotations.com^
 ||wiktcebgzqbph.space^
 ||wikvlbmtzzfmp.website^
 ||wilacrepark.com^
@@ -66548,7 +66524,6 @@
 ||wrhgivbwofdba.space^
 ||wrhuawkplaniu.online^
 ||wriizixfbdovb.space^
-||wringerstrepspinks.cfd^
 ||wringlesaviour.click^
 ||wristample.com^
 ||wristicalit.com^
@@ -66577,7 +66552,6 @@
 ||wrxdsplmtfwzp.space^
 ||wrxixuknpvjxm.website^
 ||wrxxqiblvunde.site^
-||wrybillacca.com^
 ||wrysrtitoqbgn.online^
 ||wrysslfwwaimye.com^
 ||ws-goguardian.pusher.com^
@@ -66713,7 +66687,6 @@
 ||wuxhettgdwgfe.online^
 ||wuytl.com^
 ||wuzbhjpvsf.com^
-||wuzzergola.cyou^
 ||wvdkbuoimnxyu.site^
 ||wvdme.com^
 ||wvebuflbbjgae.website^
@@ -67329,7 +67302,6 @@
 ||xhr7cqlob.com^
 ||xhs5a7i3ln.casino-minimum-indbetaling.dk^
 ||xhtkm35sw.com^
-||xhuhfqj3eh3xozg21brv.cfd^
 ||xhunajtipm.com^
 ||xhupcewu.in^
 ||xhuytw3pl9cn6vvizk.cyou^
