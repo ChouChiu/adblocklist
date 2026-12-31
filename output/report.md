@@ -1,73 +1,73 @@
 # AdBlocklist 构建与审计报告
 
-> 构建时间: 2026-12-30 21:52:50 - 2026-12-30 21:53:00 (耗时: 10.02s)
+> 构建时间: 2026-12-31 11:58:38 - 2026-12-31 11:58:46 (耗时: 7.58s)
 
 ## 一、总体概览
 
 - 配置源总数: 39
 - 启用源数量: 39
-- 拉取成功数: 39
-- 拉取失败数: 0
-- 原始行总数: 1,482,978
-- 规范化有效规则: 1,421,596
-- 误判排除规则: 2,400
+- 拉取成功数: 20
+- 拉取失败数: 19
+- 原始行总数: 1,004,956
+- 规范化有效规则: 944,871
+- 误判排除规则: 1,390
 - 白名单规则总数: 116
-- 剪枝与去重数量: 850,212
+- 剪枝与去重数量: 495,119
 
 ## 二、规则源明细状态
 
 | 规则源 | 格式 | 区域 | 层级 | 状态 | 耗时(ms) | 原始行数 | 有效规则数 | 错误信息 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| AWAvenue 秋风广告规则 | hosts | china | lite | 成功 | 70 | 2,056 | 2,014 | - |
-| OISD (Small) | adblock | all | lite | 成功 | 1247 | 71,309 | 71,195 | - |
-| Peter Lowe's List | adblock | overseas | lite | 成功 | 868 | 3,593 | 3,568 | - |
-| HaGeZi's Multi PRO | adblock | all | standard | 成功 | 111 | 242,294 | 241,884 | - |
-| HaGeZi's DoH/VPN/Proxy Bypass | adblock | all | standard | 成功 | 68 | 15,436 | 15,359 | - |
-| HaGeZi's Fake, Scam & Fraud | adblock | all | standard | 成功 | 126 | 9,691 | 9,677 | - |
-| HaGeZi's Pop-up Ads | adblock | all | standard | 成功 | 87 | 74,217 | 74,181 | - |
-| HaGeZi's Dynamic DNS (DynDNS) | adblock | all | standard | 成功 | 28 | 1,908 | 1,894 | - |
-| HaGeZi's Badware File Hoster | adblock | all | standard | 成功 | 49 | 1,390 | 1,374 | - |
-| HaGeZi's Native Tracker (Xiaomi) | adblock | china | standard | 成功 | 37 | 387 | 368 | - |
-| HaGeZi's Native Tracker (Huawei) | adblock | china | standard | 成功 | 87 | 161 | 137 | - |
-| HaGeZi's Native Tracker (Samsung) | adblock | all | standard | 成功 | 87 | 208 | 194 | - |
-| HaGeZi's Native Tracker (LG webOS TV) | adblock | all | standard | 成功 | 42 | 477 | 463 | - |
-| HaGeZi's Native Tracker (Windows & Office) | adblock | all | standard | 成功 | 111 | 413 | 344 | - |
-| HaGeZi's Native Tracker (Amazon) | adblock | overseas | standard | 成功 | 28 | 388 | 374 | - |
-| AdGuard DNS Filter | adblock | all | standard | 成功 | 238 | 212,852 | 211,924 | - |
-| StevenBlack Unified Hosts | hosts | overseas | standard | 成功 | 68 | 92,362 | 85,476 | - |
-| AdAway Default Blocklist | hosts | all | standard | 成功 | 239 | 10,606 | 6,518 | - |
-| SmartTV Blocklist (AGH) | adblock | all | standard | 成功 | 239 | 292 | 150 | - |
-| Game Console Adblock List | adblock | all | standard | 成功 | 89 | 90 | 17 | - |
-| HaGeZi's Native Tracker (OPPO & Realme) | adblock | china | standard | 成功 | 111 | 526 | 512 | - |
-| HaGeZi's Native Tracker (Vivo) | adblock | china | standard | 成功 | 101 | 313 | 299 | - |
-| HaGeZi's Native Tracker (Apple) | adblock | all | standard | 成功 | 35 | 111 | 97 | - |
-| CJX's Annoyance List | adblock | china | standard | 成功 | 91 | 1,854 | 162 | - |
-| 乘风视频过滤规则 (xinggsf) | adblock | china | standard | 成功 | 99 | 182 | 27 | - |
-| 乘风通用过滤规则 (xinggsf) | adblock | china | standard | 成功 | 46 | 1,254 | 136 | - |
-| EasyList China | adblock | china | standard | 成功 | 162 | 17,717 | 5,822 | - |
-| EasyPrivacy | adblock | all | standard | 成功 | 166 | 54,839 | 44,635 | - |
-| Dan Pollock's hosts | hosts | overseas | standard | 成功 | 146 | 13,447 | 13,110 | - |
-| 1024_hosts | hosts | china | standard | 成功 | 140 | 3,242 | 3,224 | - |
-| HaGeZi's Native Tracker (TikTok) | adblock | all | standard | 成功 | 35 | 554 | 540 | - |
-| HaGeZi's Native Tracker (Roku) | adblock | overseas | standard | 成功 | 33 | 68 | 54 | - |
-| HaGeZi's The World's Most Abused TLDs (Spam TLDs) | adblock | all | full | 成功 | 119 | 144 | 127 | - |
-| HaGeZi's Threat Intelligence Feeds (TIF Mini) | adblock | all | full | 成功 | 334 | 130,234 | 129,759 | - |
-| OISD (Big) | adblock | overseas | full | 成功 | 1492 | 220,412 | 220,139 | - |
-| anti-AD | domains | china | full | 成功 | 501 | 114,862 | 114,658 | - |
-| URLhaus Malicious URL Blocklist | adblock | all | standard | 成功 | 450 | 22,213 | 3,101 | - |
-| DandelionSprout's Anti-Malware List | hosts | all | standard | 成功 | 59 | 14,068 | 11,761 | - |
-| Phishing Army Blocklist | domains | all | full | 成功 | 359 | 146,808 | 146,322 | - |
+| AWAvenue 秋风广告规则 | hosts | china | lite | 成功 | 54 | 2,056 | 2,014 | - |
+| OISD (Small) | adblock | all | lite | 成功 | 1022 | 71,435 | 71,321 | - |
+| Peter Lowe's List | adblock | overseas | lite | 成功 | 873 | 3,593 | 3,568 | - |
+| HaGeZi's Multi PRO | adblock | all | standard | 失败 | 15 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's DoH/VPN/Proxy Bypass | adblock | all | standard | 失败 | 16 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Fake, Scam & Fraud | adblock | all | standard | 失败 | 15 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Pop-up Ads | adblock | all | standard | 失败 | 19 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Dynamic DNS (DynDNS) | adblock | all | standard | 失败 | 19 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Badware File Hoster | adblock | all | standard | 失败 | 23 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Xiaomi) | adblock | china | standard | 失败 | 22 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Huawei) | adblock | china | standard | 失败 | 22 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Samsung) | adblock | all | standard | 失败 | 24 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (LG webOS TV) | adblock | all | standard | 失败 | 35 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Windows & Office) | adblock | all | standard | 失败 | 15 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Amazon) | adblock | overseas | standard | 失败 | 22 | 0 | 0 | HTTP 404 Not Found |
+| AdGuard DNS Filter | adblock | all | standard | 成功 | 259 | 213,087 | 212,159 | - |
+| StevenBlack Unified Hosts | hosts | overseas | standard | 成功 | 33 | 92,198 | 85,313 | - |
+| AdAway Default Blocklist | hosts | all | standard | 成功 | 358 | 10,606 | 6,518 | - |
+| SmartTV Blocklist (AGH) | adblock | all | standard | 成功 | 34 | 292 | 150 | - |
+| Game Console Adblock List | adblock | all | standard | 成功 | 55 | 90 | 17 | - |
+| HaGeZi's Native Tracker (OPPO & Realme) | adblock | china | standard | 失败 | 22 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Vivo) | adblock | china | standard | 失败 | 33 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Apple) | adblock | all | standard | 失败 | 16 | 0 | 0 | HTTP 404 Not Found |
+| CJX's Annoyance List | adblock | china | standard | 成功 | 28 | 1,854 | 162 | - |
+| 乘风视频过滤规则 (xinggsf) | adblock | china | standard | 成功 | 41 | 182 | 27 | - |
+| 乘风通用过滤规则 (xinggsf) | adblock | china | standard | 成功 | 20 | 1,254 | 136 | - |
+| EasyList China | adblock | china | standard | 成功 | 217 | 17,725 | 5,830 | - |
+| EasyPrivacy | adblock | all | standard | 成功 | 265 | 54,840 | 44,636 | - |
+| Dan Pollock's hosts | hosts | overseas | standard | 成功 | 118 | 13,447 | 13,110 | - |
+| 1024_hosts | hosts | china | standard | 成功 | 73 | 3,242 | 3,224 | - |
+| HaGeZi's Native Tracker (TikTok) | adblock | all | standard | 失败 | 27 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Native Tracker (Roku) | adblock | overseas | standard | 失败 | 32 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's The World's Most Abused TLDs (Spam TLDs) | adblock | all | full | 失败 | 28 | 0 | 0 | HTTP 404 Not Found |
+| HaGeZi's Threat Intelligence Feeds (TIF Mini) | adblock | all | full | 失败 | 23 | 0 | 0 | HTTP 404 Not Found |
+| OISD (Big) | adblock | overseas | full | 成功 | 1053 | 220,807 | 220,534 | - |
+| anti-AD | domains | china | full | 成功 | 282 | 114,862 | 114,658 | - |
+| URLhaus Malicious URL Blocklist | adblock | all | standard | 成功 | 306 | 22,189 | 3,090 | - |
+| DandelionSprout's Anti-Malware List | hosts | all | standard | 成功 | 20 | 14,068 | 11,761 | - |
+| Phishing Army Blocklist | domains | all | full | 成功 | 243 | 147,129 | 146,643 | - |
 
 ## 三、9 类规则文件输出指标
 
 | 规模版本 | 覆盖范围 | 输出文件名 | 规则总数 | 白名单数 | 阻断数 | 规则体积 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| lite | china | `lite-china.txt` | 71,335 | 99 | 71,236 | 1.53 MB |
-| lite | overseas | `lite-overseas.txt` | 72,896 | 99 | 72,797 | 1.56 MB |
-| lite | all | `lite-all.txt` | 72,957 | 99 | 72,858 | 1.56 MB |
-| standard | china | `standard-china.txt` | 387,012 | 123 | 386,889 | 8.61 MB |
-| standard | overseas | `standard-overseas.txt` | 413,314 | 122 | 413,192 | 9.16 MB |
-| standard | all | `standard-all.txt` | 414,539 | 123 | 414,416 | 9.18 MB |
-| full | china | `full-china.txt` | 540,807 | 123 | 540,684 | 11.90 MB |
-| full | overseas | `full-overseas.txt` | 563,672 | 122 | 563,550 | 12.40 MB |
-| full | all | `full-all.txt` | 571,384 | 123 | 571,261 | 12.53 MB |
+| lite | china | `lite-china.txt` | 71,461 | 99 | 71,362 | 1.53 MB |
+| lite | overseas | `lite-overseas.txt` | 73,022 | 99 | 72,923 | 1.56 MB |
+| lite | all | `lite-all.txt` | 73,083 | 99 | 72,984 | 1.56 MB |
+| standard | china | `standard-china.txt` | 244,481 | 123 | 244,358 | 5.55 MB |
+| standard | overseas | `standard-overseas.txt` | 278,394 | 122 | 278,272 | 6.25 MB |
+| standard | all | `standard-all.txt` | 280,132 | 123 | 280,009 | 6.28 MB |
+| full | china | `full-china.txt` | 378,881 | 123 | 378,758 | 8.50 MB |
+| full | overseas | `full-overseas.txt` | 441,201 | 122 | 441,079 | 9.80 MB |
+| full | all | `full-all.txt` | 449,752 | 123 | 449,629 | 9.94 MB |
