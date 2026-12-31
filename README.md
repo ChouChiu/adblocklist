@@ -1,6 +1,6 @@
 # adblocklist
 
-> 最后更新: 2026-12-31 11:58:46 | 规则总数: 449,752 | 规则源状态: 20/39 正常
+> 最后更新: 2026-12-31 21:44:33 | 规则总数: 572,213 | 规则源状态: 39/39 正常
 
 定时从多个上游规则源同步规则，完成解析、规范化、去重与子域名剪枝，生成 AdGuard / Adblock Plus 兼容的规则订阅。
 
@@ -10,15 +10,15 @@
 
 | 版本 | 区域 | 文件名 | 规则数 | 白名单 | 适用场景 | 订阅链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| lite | china | `lite-china.txt` | 71,461 | 99 | 国内精简，适合低配路由器与日常免维护 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/lite-china.txt) / [本地](output/lite-china.txt) |
-| lite | overseas | `lite-overseas.txt` | 73,022 | 99 | 海外精简，适合轻量海淘与海外网页 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/lite-overseas.txt) / [本地](output/lite-overseas.txt) |
-| lite | all | `lite-all.txt` | 73,083 | 99 | 全域精简，零误杀，适合路由器与电视盒子 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/lite-all.txt) / [本地](output/lite-all.txt) |
-| standard | china | `standard-china.txt` | 244,481 | 123 | 国内标准，强力过滤国内 App 与网页广告 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/standard-china.txt) / [本地](output/standard-china.txt) |
-| standard | overseas | `standard-overseas.txt` | 278,394 | 122 | 海外标准，强力过滤海外广告与跟踪网络 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/standard-overseas.txt) / [本地](output/standard-overseas.txt) |
-| standard | all | `standard-all.txt` | 280,132 | 123 | 全域标准，平衡拦截率与稳定性，推荐主力使用 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/standard-all.txt) / [本地](output/standard-all.txt) |
-| full | china | `full-china.txt` | 378,881 | 123 | 国内全量，针对国内生态的深度拦截 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/full-china.txt) / [本地](output/full-china.txt) |
-| full | overseas | `full-overseas.txt` | 441,201 | 122 | 海外全量，针对海外生态的深度拦截 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/full-overseas.txt) / [本地](output/full-overseas.txt) |
-| full | all | `full-all.txt` | 449,752 | 123 | 全域全量，高强度去广告与深层隐私阻断 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/full-all.txt) / [本地](output/full-all.txt) |
+| lite | china | `lite-china.txt` | 71,599 | 99 | 国内精简，适合低配路由器与日常免维护 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/lite-china.txt) / [本地](output/lite-china.txt) |
+| lite | overseas | `lite-overseas.txt` | 73,160 | 99 | 海外精简，适合轻量海淘与海外网页 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/lite-overseas.txt) / [本地](output/lite-overseas.txt) |
+| lite | all | `lite-all.txt` | 73,221 | 99 | 全域精简，零误杀，适合路由器与电视盒子 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/lite-all.txt) / [本地](output/lite-all.txt) |
+| standard | china | `standard-china.txt` | 387,458 | 123 | 国内标准，强力过滤国内 App 与网页广告 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/standard-china.txt) / [本地](output/standard-china.txt) |
+| standard | overseas | `standard-overseas.txt` | 413,859 | 122 | 海外标准，强力过滤海外广告与跟踪网络 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/standard-overseas.txt) / [本地](output/standard-overseas.txt) |
+| standard | all | `standard-all.txt` | 415,084 | 123 | 全域标准，平衡拦截率与稳定性，推荐主力使用 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/standard-all.txt) / [本地](output/standard-all.txt) |
+| full | china | `full-china.txt` | 541,615 | 123 | 国内全量，针对国内生态的深度拦截 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/full-china.txt) / [本地](output/full-china.txt) |
+| full | overseas | `full-overseas.txt` | 564,500 | 122 | 海外全量，针对海外生态的深度拦截 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/full-overseas.txt) / [本地](output/full-overseas.txt) |
+| full | all | `full-all.txt` | 572,213 | 123 | 全域全量，高强度去广告与深层隐私阻断 | [Raw](https://raw.githubusercontent.com/chouchiu/adblocklist/main/output/full-all.txt) / [本地](output/full-all.txt) |
 
 ### 版本说明
 - lite（精简版）：只收录 OISD Small、AWAvenue、Peter Lowe 等极低误杀的核心源，适合路由器、智能电视。
@@ -34,28 +34,28 @@
 | 规则源 | 格式 | 区域 | 层级 | 状态 | 优先级 | 采纳数 | 上游地址 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
 | AWAvenue 秋风广告规则 | hosts | china | lite | 正常 | 100 | 2,014 | [访问](https://awavenue.top/) |
-| OISD (Small) | adblock | all | lite | 正常 | 95 | 71,321 | [访问](https://oisd.nl/) |
+| OISD (Small) | adblock | all | lite | 正常 | 95 | 71,459 | [访问](https://oisd.nl/) |
 | Peter Lowe's List | adblock | overseas | lite | 正常 | 95 | 3,568 | [访问](https://pgl.yoyo.org/adservers/) |
-| HaGeZi's Multi PRO | adblock | all | standard | 失败 | 92 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's DoH/VPN/Proxy Bypass | adblock | all | standard | 失败 | 90 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Fake, Scam & Fraud | adblock | all | standard | 失败 | 90 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Pop-up Ads | adblock | all | standard | 失败 | 88 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Dynamic DNS (DynDNS) | adblock | all | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Badware File Hoster | adblock | all | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Xiaomi) | adblock | china | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Huawei) | adblock | china | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Samsung) | adblock | all | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (LG webOS TV) | adblock | all | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Windows & Office) | adblock | all | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Amazon) | adblock | overseas | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| AdGuard DNS Filter | adblock | all | standard | 正常 | 90 | 212,159 | [访问](https://github.com/AdguardTeam/HostlistsRegistry) |
-| StevenBlack Unified Hosts | hosts | overseas | standard | 正常 | 85 | 85,313 | [访问](https://github.com/StevenBlack/hosts) |
+| HaGeZi's Multi PRO | adblock | all | standard | 正常 | 92 | 241,999 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's DoH/VPN/Proxy Bypass | adblock | all | standard | 正常 | 90 | 15,357 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Fake, Scam & Fraud | adblock | all | standard | 正常 | 90 | 9,688 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Pop-up Ads | adblock | all | standard | 正常 | 88 | 74,276 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Dynamic DNS (DynDNS) | adblock | all | standard | 正常 | 85 | 1,894 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Badware File Hoster | adblock | all | standard | 正常 | 85 | 1,373 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Xiaomi) | adblock | china | standard | 正常 | 85 | 368 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Huawei) | adblock | china | standard | 正常 | 85 | 137 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Samsung) | adblock | all | standard | 正常 | 85 | 194 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (LG webOS TV) | adblock | all | standard | 正常 | 85 | 463 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Windows & Office) | adblock | all | standard | 正常 | 85 | 344 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Amazon) | adblock | overseas | standard | 正常 | 85 | 374 | [访问](https://github.com/hagezi/dns-blocklists) |
+| AdGuard DNS Filter | adblock | all | standard | 正常 | 90 | 212,337 | [访问](https://github.com/AdguardTeam/HostlistsRegistry) |
+| StevenBlack Unified Hosts | hosts | overseas | standard | 正常 | 85 | 85,869 | [访问](https://github.com/StevenBlack/hosts) |
 | AdAway Default Blocklist | hosts | all | standard | 正常 | 85 | 6,518 | [访问](https://adaway.org/) |
 | SmartTV Blocklist (AGH) | adblock | all | standard | 正常 | 85 | 150 | [访问](https://github.com/Perflyst/PiHoleBlocklist) |
 | Game Console Adblock List | adblock | all | standard | 正常 | 85 | 17 | [访问](https://github.com/DandelionSprout/adfilt) |
-| HaGeZi's Native Tracker (OPPO & Realme) | adblock | china | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Vivo) | adblock | china | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Apple) | adblock | all | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (OPPO & Realme) | adblock | china | standard | 正常 | 85 | 512 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Vivo) | adblock | china | standard | 正常 | 85 | 299 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Apple) | adblock | all | standard | 正常 | 85 | 97 | [访问](https://github.com/hagezi/dns-blocklists) |
 | CJX's Annoyance List | adblock | china | standard | 正常 | 80 | 162 | [访问](https://github.com/cjx82630/cjxlist) |
 | 乘风视频过滤规则 (xinggsf) | adblock | china | standard | 正常 | 80 | 27 | [访问](https://github.com/xinggsf/Adblock-Plus-Rule) |
 | 乘风通用过滤规则 (xinggsf) | adblock | china | standard | 正常 | 80 | 136 | [访问](https://github.com/xinggsf/Adblock-Plus-Rule) |
@@ -63,15 +63,15 @@
 | EasyPrivacy | adblock | all | standard | 正常 | 80 | 44,636 | [访问](https://easylist.to/) |
 | Dan Pollock's hosts | hosts | overseas | standard | 正常 | 75 | 13,110 | [访问](https://someonewhocares.org/hosts/) |
 | 1024_hosts | hosts | china | standard | 正常 | 75 | 3,224 | [访问](https://github.com/Goooler/1024_hosts) |
-| HaGeZi's Native Tracker (TikTok) | adblock | all | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Native Tracker (Roku) | adblock | overseas | standard | 失败 | 85 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's The World's Most Abused TLDs (Spam TLDs) | adblock | all | full | 失败 | 90 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| HaGeZi's Threat Intelligence Feeds (TIF Mini) | adblock | all | full | 失败 | 95 | - | [访问](https://github.com/hagezi/dns-blocklists) |
-| OISD (Big) | adblock | overseas | full | 正常 | 75 | 220,534 | [访问](https://oisd.nl/) |
+| HaGeZi's Native Tracker (TikTok) | adblock | all | standard | 正常 | 85 | 540 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Native Tracker (Roku) | adblock | overseas | standard | 正常 | 85 | 54 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's The World's Most Abused TLDs (Spam TLDs) | adblock | all | full | 正常 | 90 | 127 | [访问](https://github.com/hagezi/dns-blocklists) |
+| HaGeZi's Threat Intelligence Feeds (TIF Mini) | adblock | all | full | 正常 | 95 | 129,937 | [访问](https://github.com/hagezi/dns-blocklists) |
+| OISD (Big) | adblock | overseas | full | 正常 | 75 | 220,569 | [访问](https://oisd.nl/) |
 | anti-AD | domains | china | full | 正常 | 70 | 114,658 | [访问](https://anti-ad.net/) |
-| URLhaus Malicious URL Blocklist | adblock | all | standard | 正常 | 90 | 3,090 | [访问](https://gitlab.com/malware-filter/urlhaus-filter) |
+| URLhaus Malicious URL Blocklist | adblock | all | standard | 正常 | 90 | 3,132 | [访问](https://gitlab.com/malware-filter/urlhaus-filter) |
 | DandelionSprout's Anti-Malware List | hosts | all | standard | 正常 | 85 | 11,761 | [访问](https://github.com/DandelionSprout/adfilt) |
-| Phishing Army Blocklist | domains | all | full | 正常 | 88 | 146,643 | [访问](https://phishing.army/) |
+| Phishing Army Blocklist | domains | all | full | 正常 | 88 | 146,267 | [访问](https://phishing.army/) |
 
 ---
 

@@ -1,11 +1,11 @@
 {
-  "startTime": "2026-12-31 11:58:38",
-  "endTime": "2026-12-31 11:58:46",
-  "durationMs": 7577,
+  "startTime": "2026-12-31 21:44:26",
+  "endTime": "2026-12-31 21:44:33",
+  "durationMs": 7384,
   "totalSourcesConfigured": 39,
   "totalSourcesEnabled": 39,
-  "totalSourcesSuccess": 20,
-  "totalSourcesFailed": 19,
+  "totalSourcesSuccess": 39,
+  "totalSourcesFailed": 0,
   "sourceResults": [
     {
       "source": {
@@ -22,7 +22,7 @@
         "reason": "GitHub 热门中文广告规则项目，超低内存占用且高频维护"
       },
       "success": true,
-      "durationMs": 54,
+      "durationMs": 47,
       "rawLineCount": 2056,
       "validRuleCount": 2014
     },
@@ -41,9 +41,9 @@
         "reason": "国际权威低误杀规则，遵循 Block Don't break 哲学"
       },
       "success": true,
-      "durationMs": 1022,
-      "rawLineCount": 71435,
-      "validRuleCount": 71321
+      "durationMs": 950,
+      "rawLineCount": 71573,
+      "validRuleCount": 71459
     },
     {
       "source": {
@@ -60,7 +60,7 @@
         "reason": "历史悠久、审核严格，社区公认零误杀声誉"
       },
       "success": true,
-      "durationMs": 873,
+      "durationMs": 671,
       "rawLineCount": 3593,
       "validRuleCount": 3568
     },
@@ -78,11 +78,10 @@
         "description": "HaGeZi 旗舰综合广告与隐私拦截列表，兼顾高拦截率与超低误杀",
         "reason": "全球公认的高质量综合过滤源，全方位阻断广告、追踪器与遥测"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 15,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 46,
+      "rawLineCount": 242410,
+      "validRuleCount": 241999
     },
     {
       "source": {
@@ -98,11 +97,10 @@
         "description": "阻断加密 DNS (DoH/DoT/DoQ) 与代理通道，防止智能设备绕过局域网拦截",
         "reason": "防止应用、电视与移动端硬编码 DoH 逃避局域网 DNS 去广告防护"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 16,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 47,
+      "rawLineCount": 15434,
+      "validRuleCount": 15357
     },
     {
       "source": {
@@ -118,11 +116,10 @@
         "description": "拦截虚假商店、诈骗转账、钓鱼理财与仿冒欺诈站点",
         "reason": "有效防范网络黑产与欺诈钓鱼，提供基础金融安全防护"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 15,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 16,
+      "rawLineCount": 9702,
+      "validRuleCount": 9688
     },
     {
       "source": {
@@ -138,11 +135,10 @@
         "description": "专注于拦截恶意弹窗、强制重定向及悬浮广告网络",
         "reason": "专项阻断高频弹窗域名，显著提升网页浏览体验"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 19,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 32,
+      "rawLineCount": 74312,
+      "validRuleCount": 74276
     },
     {
       "source": {
@@ -158,11 +154,10 @@
         "description": "阻断被恶意软件和僵尸网络频繁滥用的动态域名服务",
         "reason": "有效遏制恶意软件利用动态 DNS 建立隐蔽 C2 通信"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 19,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 7,
+      "rawLineCount": 1908,
+      "validRuleCount": 1894
     },
     {
       "source": {
@@ -178,11 +173,10 @@
         "description": "拦截捆绑流氓软件、虚假高速下载按钮的不良网盘与分发站",
         "reason": "阻断恶意推广下载器与捆绑安装包传播路径"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 23,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 52,
+      "rawLineCount": 1389,
+      "validRuleCount": 1373
     },
     {
       "source": {
@@ -198,11 +192,10 @@
         "description": "专项拦截小米手机与 MIUI/HyperOS 系统内置广告及遥测追踪",
         "reason": "遏制小米生态设备自带开屏与遥测数据回传"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 22,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 47,
+      "rawLineCount": 387,
+      "validRuleCount": 368
     },
     {
       "source": {
@@ -218,11 +211,10 @@
         "description": "专项拦截华为/荣耀设备系统应用内置广告与遥测收集",
         "reason": "遏制华为生态设备自带广告与用户行为数据回传"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 22,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 52,
+      "rawLineCount": 161,
+      "validRuleCount": 137
     },
     {
       "source": {
@@ -238,11 +230,10 @@
         "description": "专项拦截三星智能手机与三星智能电视遥测及开屏广告",
         "reason": "针对三星设备自带遥测与推送广告的专项过滤"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 24,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 47,
+      "rawLineCount": 208,
+      "validRuleCount": 194
     },
     {
       "source": {
@@ -258,11 +249,10 @@
         "description": "专项拦截 LG 智能电视 webOS 开机广告、主页横幅与遥测",
         "reason": "家庭大屏去广告，有效改善 LG 电视使用体验"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 35,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 28,
+      "rawLineCount": 477,
+      "validRuleCount": 463
     },
     {
       "source": {
@@ -278,11 +268,10 @@
         "description": "拦截 Windows 系统与 Office 组件内置诊断、推广与遥测",
         "reason": "遏制操作系统级别的后台隐蔽数据追踪"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 15,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 47,
+      "rawLineCount": 413,
+      "validRuleCount": 344
     },
     {
       "source": {
@@ -298,11 +287,10 @@
         "description": "拦截亚马逊 Echo、Fire TV、Kindle 等设备的遥测广告与追踪",
         "reason": "海外智能家居设备遥测阻断专项补充"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 22,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 10,
+      "rawLineCount": 388,
+      "validRuleCount": 374
     },
     {
       "source": {
@@ -319,9 +307,9 @@
         "reason": "结合 AdGuard Base、Tracking 和 EasyList，由官方团队维护"
       },
       "success": true,
-      "durationMs": 259,
-      "rawLineCount": 213087,
-      "validRuleCount": 212159
+      "durationMs": 52,
+      "rawLineCount": 213265,
+      "validRuleCount": 212337
     },
     {
       "source": {
@@ -338,9 +326,9 @@
         "reason": "GitHub 2.7w+ stars，全球最广泛使用的 hosts 拦截源"
       },
       "success": true,
-      "durationMs": 33,
-      "rawLineCount": 92198,
-      "validRuleCount": 85313
+      "durationMs": 28,
+      "rawLineCount": 92755,
+      "validRuleCount": 85869
     },
     {
       "source": {
@@ -357,7 +345,7 @@
         "reason": "移动端广告拦截基石，覆盖常用 App 广告与追踪域名"
       },
       "success": true,
-      "durationMs": 358,
+      "durationMs": 194,
       "rawLineCount": 10606,
       "validRuleCount": 6518
     },
@@ -395,7 +383,7 @@
         "reason": "家庭游戏设备广告拦截专项补充"
       },
       "success": true,
-      "durationMs": 55,
+      "durationMs": 52,
       "rawLineCount": 90,
       "validRuleCount": 17
     },
@@ -413,11 +401,10 @@
         "description": "拦截 OPPO 与 Realme 设备系统应用内置广告与 ColorOS 遥测数据回传",
         "reason": "覆盖国内主流品牌 OPPO/Realme 移动设备的原生去广告需求"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 22,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 47,
+      "rawLineCount": 526,
+      "validRuleCount": 512
     },
     {
       "source": {
@@ -433,11 +420,10 @@
         "description": "拦截 Vivo/iQOO 设备系统应用内置广告、开屏及 OriginOS 遥测",
         "reason": "覆盖国内主流品牌 Vivo/iQOO 移动设备的原生去广告需求"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 33,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 54,
+      "rawLineCount": 313,
+      "validRuleCount": 299
     },
     {
       "source": {
@@ -453,11 +439,10 @@
         "description": "拦截 Apple 诊断度量、iAd 广告网络与系统遥测，不影响 iCloud 及系统更新",
         "reason": "针对 iOS/macOS 生态的遥测与内置广告过滤"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 16,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 72,
+      "rawLineCount": 111,
+      "validRuleCount": 97
     },
     {
       "source": {
@@ -474,7 +459,7 @@
         "reason": "国内知名维护者 CJX 维护的烦人元素补充规则"
       },
       "success": true,
-      "durationMs": 28,
+      "durationMs": 17,
       "rawLineCount": 1854,
       "validRuleCount": 162
     },
@@ -493,7 +478,7 @@
         "reason": "针对视频流媒体广告的专项规则"
       },
       "success": true,
-      "durationMs": 41,
+      "durationMs": 47,
       "rawLineCount": 182,
       "validRuleCount": 27
     },
@@ -512,7 +497,7 @@
         "reason": "与乘风视频规则配套，由资深维护者持续维护的经典中文规则"
       },
       "success": true,
-      "durationMs": 20,
+      "durationMs": 14,
       "rawLineCount": 1254,
       "validRuleCount": 136
     },
@@ -531,7 +516,7 @@
         "reason": "Adblock Plus 官方中国区基础规则库"
       },
       "success": true,
-      "durationMs": 217,
+      "durationMs": 64,
       "rawLineCount": 17725,
       "validRuleCount": 5830
     },
@@ -550,8 +535,8 @@
         "reason": "全球公认的跟踪器拦截行业基准"
       },
       "success": true,
-      "durationMs": 265,
-      "rawLineCount": 54840,
+      "durationMs": 55,
+      "rawLineCount": 54841,
       "validRuleCount": 44636
     },
     {
@@ -569,7 +554,7 @@
         "reason": "资深安全维护者运营数十年的经典源"
       },
       "success": true,
-      "durationMs": 118,
+      "durationMs": 95,
       "rawLineCount": 13447,
       "validRuleCount": 13110
     },
@@ -588,7 +573,7 @@
         "reason": "补充穿山甲、优量汇等移动端 SDK 域名"
       },
       "success": true,
-      "durationMs": 73,
+      "durationMs": 19,
       "rawLineCount": 3242,
       "validRuleCount": 3224
     },
@@ -606,11 +591,10 @@
         "description": "专项拦截抖音/TikTok 与字节跳动系原生广告与遥测数据回传",
         "reason": "补充短视频与海外移动端原生追踪器过滤"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 27,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 46,
+      "rawLineCount": 554,
+      "validRuleCount": 540
     },
     {
       "source": {
@@ -626,11 +610,10 @@
         "description": "专项拦截 Roku 智能流媒体电视开屏、主页广告与遥测追踪",
         "reason": "家庭场景下海外主流智能电视去广告补充"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 32,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 46,
+      "rawLineCount": 68,
+      "validRuleCount": 54
     },
     {
       "source": {
@@ -646,11 +629,10 @@
         "description": "阻断被 Spamhaus、Cloudflare Radar 认定为黑产高频滥用的垃圾顶级域名",
         "reason": "有效防范黑产利用廉价/免费顶级域名批量注册钓鱼欺诈站点"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
-      "durationMs": 28,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "success": true,
+      "durationMs": 46,
+      "rawLineCount": 144,
+      "validRuleCount": 127
     },
     {
       "source": {
@@ -666,11 +648,10 @@
         "description": "针对恶意软件、钓鱼欺诈与 C2 僵尸网络的活跃高危威胁情报阻断源（高精度清洗版）",
         "reason": "剔除死链与失效域名，保留高危活跃威胁，兼顾极高防御强度与文件体积控制"
       },
-      "success": false,
-      "error": "HTTP 404 Not Found",
+      "success": true,
       "durationMs": 23,
-      "rawLineCount": 0,
-      "validRuleCount": 0
+      "rawLineCount": 130412,
+      "validRuleCount": 129937
     },
     {
       "source": {
@@ -687,9 +668,9 @@
         "reason": "为海外全量版提供高覆盖率的权威全量源"
       },
       "success": true,
-      "durationMs": 1053,
-      "rawLineCount": 220807,
-      "validRuleCount": 220534
+      "durationMs": 1318,
+      "rawLineCount": 220842,
+      "validRuleCount": 220569
     },
     {
       "source": {
@@ -706,7 +687,7 @@
         "reason": "规则覆盖面极广，纳入 full 级别并依靠排除表防误杀"
       },
       "success": true,
-      "durationMs": 282,
+      "durationMs": 236,
       "rawLineCount": 114862,
       "validRuleCount": 114658
     },
@@ -725,9 +706,9 @@
         "reason": "权威安全威胁情报上游，轻量高精准，补充恶意软件防护"
       },
       "success": true,
-      "durationMs": 306,
-      "rawLineCount": 22189,
-      "validRuleCount": 3090
+      "durationMs": 384,
+      "rawLineCount": 22282,
+      "validRuleCount": 3132
     },
     {
       "source": {
@@ -744,7 +725,7 @@
         "reason": "社区知名高频维护反恶意软件上游，零误杀口碑良好"
       },
       "success": true,
-      "durationMs": 20,
+      "durationMs": 45,
       "rawLineCount": 14068,
       "validRuleCount": 11761
     },
@@ -763,16 +744,16 @@
         "reason": "专项强化全量版反钓鱼与账号防盗安全防护"
       },
       "success": true,
-      "durationMs": 243,
-      "rawLineCount": 147129,
-      "validRuleCount": 146643
+      "durationMs": 337,
+      "rawLineCount": 146753,
+      "validRuleCount": 146267
     }
   ],
-  "totalRawRules": 1004956,
-  "totalValidNormalizedRules": 944871,
-  "totalExcludedCount": 1390,
+  "totalRawRules": 1484899,
+  "totalValidNormalizedRules": 1423477,
+  "totalExcludedCount": 2401,
   "totalWhitelistedCount": 116,
-  "totalDeduplicatedCount": 495119,
+  "totalDeduplicatedCount": 851264,
   "matrixStats": [
     {
       "matrixKey": "lite-china",
@@ -780,10 +761,10 @@
       "region": "china",
       "fileName": "lite-china.txt",
       "filePath": "output/lite-china.txt",
-      "totalCount": 71461,
+      "totalCount": 71599,
       "allowCount": 99,
-      "blockCount": 71362,
-      "fileSizeBytes": 1607234
+      "blockCount": 71500,
+      "fileSizeBytes": 1610334
     },
     {
       "matrixKey": "lite-overseas",
@@ -791,10 +772,10 @@
       "region": "overseas",
       "fileName": "lite-overseas.txt",
       "filePath": "output/lite-overseas.txt",
-      "totalCount": 73022,
+      "totalCount": 73160,
       "allowCount": 99,
-      "blockCount": 72923,
-      "fileSizeBytes": 1637407
+      "blockCount": 73061,
+      "fileSizeBytes": 1640507
     },
     {
       "matrixKey": "lite-all",
@@ -802,10 +783,10 @@
       "region": "all",
       "fileName": "lite-all.txt",
       "filePath": "output/lite-all.txt",
-      "totalCount": 73083,
+      "totalCount": 73221,
       "allowCount": 99,
-      "blockCount": 72984,
-      "fileSizeBytes": 1638783
+      "blockCount": 73122,
+      "fileSizeBytes": 1641883
     },
     {
       "matrixKey": "standard-china",
@@ -813,10 +794,10 @@
       "region": "china",
       "fileName": "standard-china.txt",
       "filePath": "output/standard-china.txt",
-      "totalCount": 244481,
+      "totalCount": 387458,
       "allowCount": 123,
-      "blockCount": 244358,
-      "fileSizeBytes": 5822301
+      "blockCount": 387335,
+      "fileSizeBytes": 9038638
     },
     {
       "matrixKey": "standard-overseas",
@@ -824,10 +805,10 @@
       "region": "overseas",
       "fileName": "standard-overseas.txt",
       "filePath": "output/standard-overseas.txt",
-      "totalCount": 278394,
+      "totalCount": 413859,
       "allowCount": 122,
-      "blockCount": 278272,
-      "fileSizeBytes": 6555803
+      "blockCount": 413737,
+      "fileSizeBytes": 9618624
     },
     {
       "matrixKey": "standard-all",
@@ -835,10 +816,10 @@
       "region": "all",
       "fileName": "standard-all.txt",
       "filePath": "output/standard-all.txt",
-      "totalCount": 280132,
+      "totalCount": 415084,
       "allowCount": 123,
-      "blockCount": 280009,
-      "fileSizeBytes": 6585142
+      "blockCount": 414961,
+      "fileSizeBytes": 9638765
     },
     {
       "matrixKey": "full-china",
@@ -846,10 +827,10 @@
       "region": "china",
       "fileName": "full-china.txt",
       "filePath": "output/full-china.txt",
-      "totalCount": 378881,
+      "totalCount": 541615,
       "allowCount": 123,
-      "blockCount": 378758,
-      "fileSizeBytes": 8917598
+      "blockCount": 541492,
+      "fileSizeBytes": 12489475
     },
     {
       "matrixKey": "full-overseas",
@@ -857,10 +838,10 @@
       "region": "overseas",
       "fileName": "full-overseas.txt",
       "filePath": "output/full-overseas.txt",
-      "totalCount": 441201,
+      "totalCount": 564500,
       "allowCount": 122,
-      "blockCount": 441079,
-      "fileSizeBytes": 10275703
+      "blockCount": 564378,
+      "fileSizeBytes": 13019515
     },
     {
       "matrixKey": "full-all",
@@ -868,10 +849,10 @@
       "region": "all",
       "fileName": "full-all.txt",
       "filePath": "output/full-all.txt",
-      "totalCount": 449752,
+      "totalCount": 572213,
       "allowCount": 123,
-      "blockCount": 449629,
-      "fileSizeBytes": 10426072
+      "blockCount": 572090,
+      "fileSizeBytes": 13154515
     }
   ]
 }
